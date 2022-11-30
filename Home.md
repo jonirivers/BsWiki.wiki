@@ -1,2 +1,2 @@
 Welcome to the BsWiki wiki!  
-Gay Twinks, Males Macrophilia, Yaoi and everything just about Boys.
+Gay Porn, Macrophilia, Yaoi and everything just about Young Boys.
